@@ -1,0 +1,8 @@
+{
+  "name": "eval-hyg-20ae3b",
+  "private": true,
+  "scripts": {
+    "deploy": "ccp deploy --prod",
+    "dev": "ccp dev"
+  }
+}
