@@ -1,0 +1,8 @@
+{
+  "name": "eval-hyg-fcf675",
+  "private": true,
+  "scripts": {
+    "deploy": "ccp deploy --prod",
+    "dev": "ccp dev"
+  }
+}
