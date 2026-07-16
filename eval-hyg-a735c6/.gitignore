@@ -1,0 +1,4 @@
+.ccp/
+node_modules/
+dist/
+.env
